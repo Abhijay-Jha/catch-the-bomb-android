@@ -1,0 +1,37 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Deep Blue Base -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#0F2027"
+                android:centerColor="#203A43"
+                android:endColor="#2C5364"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Top Glow -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#40FFFFFF"
+                android:endColor="#00000000"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Vignette Effect -->
+    <item>
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="800dp"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:startColor="#00000000"
+                android:endColor="#AA000000"/>
+        </shape>
+    </item>
+
+</layer-list>

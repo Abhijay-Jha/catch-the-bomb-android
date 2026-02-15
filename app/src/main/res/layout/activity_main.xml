@@ -1,0 +1,67 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Animated Background -->
+    <ImageView
+        android:id="@+id/homeBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/home_bg"/>
+
+    <!-- Dark overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"/>
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="30dp">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CATCH THE BOMB"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="60dp"/>
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="START GAME"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/difficultyButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="DIFFICULTY"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/leaderboardButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="LEADERBOARD"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/creditsButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="CREDITS"/>
+
+    </LinearLayout>
+
+</FrameLayout>

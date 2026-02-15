@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootFrame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Layer -->
+    <ImageView
+        android:id="@+id/backgroundLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/city_bg"/>
+
+
+    <!-- Decorative Props Layer -->
+    <ImageView
+        android:id="@+id/propStars"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.15"
+        android:scaleType="fitXY"
+        android:src="@drawable/prop_overlay"/>
+
+    <!-- Game Area -->
+    <RelativeLayout
+        android:id="@+id/gameLayout"
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+    </RelativeLayout>
+    <!-- PowerUp Timer Bar -->
+    <ProgressBar
+        android:id="@+id/powerBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:max="100"
+        android:progress="100"
+        android:visibility="gone"/>
+
+
+    <!-- UI Overlay Layer -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="20dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SCORE 0"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"/>
+
+        <ImageView
+            android:id="@+id/shieldIcon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/shield"
+            android:visibility="gone"/>
+
+        <ImageView
+            android:id="@+id/doubleIcon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/double_score"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+    <!-- Glow Border (Shield Effect) -->
+
+
+
+
+
+</FrameLayout>
